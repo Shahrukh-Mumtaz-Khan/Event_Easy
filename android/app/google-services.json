@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "744598340651",
+    "project_id": "signin-4d2bb",
+    "storage_bucket": "signin-4d2bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:744598340651:android:8e66da285b18dec856d66e",
+        "android_client_info": {
+          "package_name": "com.example.event_easy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuOBcivwf1EzCRQpRnUOLgwt1UHSaOG1Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
